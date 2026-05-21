@@ -1,0 +1,22 @@
+{
+  "name": "AppSetting",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "description": "Setting key (e.g. clevertel_api_key)"
+    },
+    "value": {
+      "type": "string",
+      "description": "Setting value (stored as string)"
+    },
+    "label": {
+      "type": "string",
+      "description": "Human-readable label"
+    }
+  },
+  "required": [
+    "key",
+    "value"
+  ]
+}

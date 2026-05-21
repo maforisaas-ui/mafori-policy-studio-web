@@ -1,0 +1,49 @@
+{
+  "name": "DeliveryLog",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "Reference to client"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Client name at time of send"
+    },
+    "report_id": {
+      "type": "string",
+      "description": "Reference to report"
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "email",
+        "whatsapp",
+        "sms"
+      ],
+      "description": "Delivery channel used"
+    },
+    "recipient": {
+      "type": "string",
+      "description": "Phone number or email address"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "sent",
+        "failed",
+        "pending"
+      ],
+      "default": "pending"
+    },
+    "error": {
+      "type": "string",
+      "description": "Error message if failed"
+    }
+  },
+  "required": [
+    "channel",
+    "recipient",
+    "status"
+  ]
+}

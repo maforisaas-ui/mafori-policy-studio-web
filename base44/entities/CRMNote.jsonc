@@ -1,0 +1,47 @@
+{
+  "name": "CRMNote",
+  "type": "object",
+  "properties": {
+    "lead_id": {
+      "type": "string",
+      "description": "Reference to lead (if prospect)"
+    },
+    "client_id": {
+      "type": "string",
+      "description": "Reference to client (if existing)"
+    },
+    "contact_name": {
+      "type": "string",
+      "description": "Name of the person"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "Call",
+        "Email",
+        "WhatsApp",
+        "Meeting",
+        "Note",
+        "SMS"
+      ],
+      "default": "Note"
+    },
+    "body": {
+      "type": "string",
+      "description": "Note content"
+    },
+    "follow_up_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Follow-up date"
+    },
+    "follow_up_done": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "body",
+    "type"
+  ]
+}

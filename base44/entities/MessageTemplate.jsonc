@@ -1,0 +1,45 @@
+{
+  "name": "MessageTemplate",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Template name"
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "WhatsApp",
+        "SMS",
+        "Email",
+        "Call"
+      ],
+      "description": "Channel this template is for"
+    },
+    "subject": {
+      "type": "string",
+      "description": "Email subject (email only)"
+    },
+    "body": {
+      "type": "string",
+      "description": "Message body with placeholders like {client_name}"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Onboarding",
+        "LOA",
+        "Policy",
+        "Follow-up",
+        "Reminder",
+        "General"
+      ],
+      "default": "General"
+    }
+  },
+  "required": [
+    "name",
+    "channel",
+    "body"
+  ]
+}

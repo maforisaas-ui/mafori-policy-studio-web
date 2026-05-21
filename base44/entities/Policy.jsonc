@@ -1,0 +1,66 @@
+{
+  "name": "Policy",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "Reference to client"
+    },
+    "product_provider": {
+      "type": "string",
+      "description": "Insurance provider name"
+    },
+    "product_type": {
+      "type": "string",
+      "description": "Type of product"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Inactive"
+      ],
+      "description": "Policy status"
+    },
+    "details": {
+      "type": "string",
+      "description": "Policy details/packages"
+    },
+    "premium": {
+      "type": "string",
+      "description": "Premium amount"
+    },
+    "benefit": {
+      "type": "string",
+      "description": "Benefit information"
+    },
+    "policy_number": {
+      "type": "string",
+      "description": "Policy number"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Policy start date"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Policy expiry/end date"
+    },
+    "beneficiary": {
+      "type": "string",
+      "description": "Beneficiary name"
+    },
+    "document_url": {
+      "type": "string",
+      "description": "Uploaded policy document URL"
+    }
+  },
+  "required": [
+    "client_id",
+    "product_provider",
+    "product_type",
+    "status"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "CommunicationLog",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "Reference to client"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Client name at time of send"
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "WhatsApp",
+        "SMS",
+        "Email",
+        "Call"
+      ],
+      "description": "Communication channel"
+    },
+    "direction": {
+      "type": "string",
+      "enum": [
+        "outbound",
+        "inbound"
+      ],
+      "default": "outbound"
+    },
+    "body": {
+      "type": "string",
+      "description": "Message body"
+    },
+    "subject": {
+      "type": "string",
+      "description": "Email subject"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "sent",
+        "delivered",
+        "failed",
+        "logged"
+      ],
+      "default": "sent"
+    },
+    "attachment_url": {
+      "type": "string",
+      "description": "URL of attached document"
+    },
+    "attachment_name": {
+      "type": "string",
+      "description": "Document name"
+    },
+    "sent_by": {
+      "type": "string",
+      "description": "Advisor email"
+    }
+  },
+  "required": [
+    "channel",
+    "client_name"
+  ]
+}

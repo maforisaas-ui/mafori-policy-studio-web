@@ -1,0 +1,70 @@
+{
+  "name": "Task",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Task title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Task details"
+    },
+    "client_id": {
+      "type": "string",
+      "description": "Reference to client"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Client name for display"
+    },
+    "assigned_to": {
+      "type": "string",
+      "description": "Email of team member assigned"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Deadline"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "Low",
+        "Medium",
+        "High",
+        "Urgent"
+      ],
+      "default": "Medium"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "LOA Renewal",
+        "Policy Review",
+        "Follow-up",
+        "Report",
+        "Other"
+      ],
+      "default": "Follow-up"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Open",
+        "In Progress",
+        "Done",
+        "Cancelled"
+      ],
+      "default": "Open"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Progress notes"
+    }
+  },
+  "required": [
+    "title",
+    "status"
+  ]
+}

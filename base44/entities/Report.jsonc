@@ -1,0 +1,49 @@
+{
+  "name": "Report",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "Reference to client"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Client full name"
+    },
+    "client_id_number": {
+      "type": "string",
+      "description": "Client ID number"
+    },
+    "policies_snapshot": {
+      "type": "string",
+      "description": "JSON string of policies at time of report"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Processing",
+        "Complete",
+        "Sent",
+        "Failed"
+      ],
+      "default": "Processing"
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report generation date"
+    },
+    "source": {
+      "type": "string",
+      "description": "How the report was created"
+    },
+    "pdf_url": {
+      "type": "string",
+      "description": "URL of generated PDF"
+    }
+  },
+  "required": [
+    "client_name",
+    "client_id_number"
+  ]
+}

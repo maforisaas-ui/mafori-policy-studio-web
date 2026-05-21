@@ -1,0 +1,102 @@
+{
+  "name": "SecureDocumentLink",
+  "type": "object",
+  "properties": {
+    "token": {
+      "type": "string",
+      "description": "Unique secure token for this link"
+    },
+    "client_id": {
+      "type": "string",
+      "description": "Reference to client"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Client full name"
+    },
+    "client_id_number": {
+      "type": "string",
+      "description": "Client SA ID number used for verification"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "LOA",
+        "Policy Summary",
+        "Report",
+        "Contract",
+        "Statement",
+        "Application Form",
+        "Financial Document",
+        "Other"
+      ],
+      "description": "Type of document"
+    },
+    "document_url": {
+      "type": "string",
+      "description": "URL of the actual PDF document"
+    },
+    "document_name": {
+      "type": "string",
+      "description": "Display name of the document"
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When this link expires"
+    },
+    "allow_download": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether client can download the PDF"
+    },
+    "allow_print": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether client can print"
+    },
+    "watermark": {
+      "type": "boolean",
+      "default": true,
+      "description": "Apply watermark to document"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "expired",
+        "revoked"
+      ],
+      "default": "active"
+    },
+    "sent_via": {
+      "type": "string",
+      "description": "Channel used to send link"
+    },
+    "view_count": {
+      "type": "number",
+      "default": 0,
+      "description": "Number of times document was viewed"
+    },
+    "last_viewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "failed_attempts": {
+      "type": "number",
+      "default": 0,
+      "description": "Number of failed verification attempts"
+    },
+    "first_opened_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When client first clicked the link"
+    }
+  },
+  "required": [
+    "token",
+    "client_id_number",
+    "document_url",
+    "document_type"
+  ]
+}

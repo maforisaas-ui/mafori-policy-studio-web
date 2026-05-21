@@ -1,0 +1,18 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "superadmin",
+        "admin",
+        "manager",
+        "user",
+        "viewer"
+      ],
+      "default": "user",
+      "description": "User role. superadmin is reserved for maforisaas@gmail.com"
+    }
+  }
+}

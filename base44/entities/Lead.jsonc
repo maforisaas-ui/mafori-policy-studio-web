@@ -1,0 +1,68 @@
+{
+  "name": "Lead",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Full name"
+    },
+    "surname": {
+      "type": "string",
+      "description": "Surname"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "Referral",
+        "Walk-in",
+        "Social Media",
+        "Cold Call",
+        "Website",
+        "Other"
+      ],
+      "default": "Other"
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "New",
+        "Contacted",
+        "Interested",
+        "Quote Sent",
+        "Converted",
+        "Lost"
+      ],
+      "default": "New"
+    },
+    "assigned_to": {
+      "type": "string",
+      "description": "Assigned broker email"
+    },
+    "notes": {
+      "type": "string",
+      "description": "General notes"
+    },
+    "follow_up_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Next follow-up date"
+    },
+    "product_interest": {
+      "type": "string",
+      "description": "Products they are interested in"
+    }
+  },
+  "required": [
+    "name",
+    "surname",
+    "phone"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "AuditLog",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of user who performed the action"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Full name of user"
+    },
+    "user_role": {
+      "type": "string",
+      "description": "Role at time of action"
+    },
+    "action": {
+      "type": "string",
+      "description": "Action performed e.g. EXPORT_CSV, VIEW_CLIENT, PRINT_REPORT"
+    },
+    "resource": {
+      "type": "string",
+      "description": "Resource type affected e.g. Client, Report"
+    },
+    "resource_id": {
+      "type": "string",
+      "description": "ID of affected record"
+    },
+    "details": {
+      "type": "string",
+      "description": "Human-readable description of the action"
+    },
+    "ip_note": {
+      "type": "string",
+      "description": "Additional context"
+    }
+  },
+  "required": [
+    "action",
+    "details"
+  ]
+}

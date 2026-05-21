@@ -1,0 +1,37 @@
+{
+  "name": "ClientAuthorisation",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "Reference to client"
+    },
+    "loa_sent_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the LOA was sent to the client"
+    },
+    "loa_signed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the client signed the LOA"
+    },
+    "delivery_method": {
+      "type": "string",
+      "enum": [
+        "email",
+        "whatsapp",
+        "sms"
+      ],
+      "default": "email",
+      "description": "How the LOA was delivered"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "client_id"
+  ]
+}
